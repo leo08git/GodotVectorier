@@ -40,7 +40,8 @@ do NOT report any issues from GodotVectorier to the community responsible for th
 - Unity importing
 
 ### Disclaimer
-The MIT license only applies for the source code assets and scripts, ripped game resources are property of Nekki.
+1. The MIT license only applies for the source code assets and scripts, ripped game resources are property of Nekki.
+2. Updates will rarely happen due to me (Leo08) not modding Vector as frequently as before.
 
 ### How to install?
 1. Download [Godot 4.6.1](https://godotengine.org/download/archive/4.6.1-stable/) & [The project](https://github.com/leo08git/GodotVectorier/archive/refs/tags/Beta1.1.zip)
