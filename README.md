@@ -1,3 +1,9 @@
+<i><sub> Due to the upcoming native Vector level editor, I see no point to keep this project active and will be moving on.
+Thank you to everyone who gave it a chance. 
+Aswell I will move on from Vector modding in general since it's no longer something I feel like doing anymore, been that way for a while. If you want to create levels on the classic version, check out [Gordon's editor](https://www.youtube.com/watch?v=v15vs67wujU).
+</sub></i>
+
+
 # GodotVectorier
 GodotVectorier is a level editor made in Godot Editor for the 2D parkour game "Vector". ([Godot 4.6.1](https://godotengine.org/download/archive/4.6.1-stable/))
 
